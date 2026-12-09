@@ -95,7 +95,7 @@ export default function LikedPropertiesPanel({
                 {/* Property Image */}
                 <div className="relative w-full h-32 rounded-lg overflow-hidden mb-3 bg-gray-200">
                   <img
-                    src={property.imageUrl}
+                    src={property.images?.[0] ?? property.imageUrl ?? "/images/prop1.jpg"}
                     alt={property.title}
                     className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-300"
                   />
@@ -106,7 +106,9 @@ export default function LikedPropertiesPanel({
                   <h3 className="font-bold text-gray-900 group-hover:text-blue-600 transition line-clamp-2">
                     {property.title}
                   </h3>
-                  <p className="text-xs text-gray-600 line-clamp-1">{property.location}</p>
+                  <p className="text-xs text-gray-600 line-clamp-1">
+                    {property.address ?? property.location ?? property.city}
+                  </p>
 
                   {/* Price and Details */}
                   <div className="flex items-center justify-between pt-2">

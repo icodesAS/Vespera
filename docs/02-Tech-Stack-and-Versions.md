@@ -15,7 +15,7 @@ a recipe: if you swap one ingredient for a newer one, the dish can fail. **Do no
 **Dependencies**
 | Package | Exact version | Used for | Browser or server |
 |---------|---------------|----------|-------------------|
-| next | **16.4.0** | framework (App Router, Turbopack) | both |
+| next | **16.4.6** | framework (App Router, Turbopack) | both |
 | react, react-dom | **19.3.0** | UI | both |
 | firebase | **13.0.0** | Auth + Firestore (modular SDK) | **browser only** |
 | firebase-admin | **14.5.0** | verify login tokens on AI routes | **server only** |
@@ -35,7 +35,7 @@ a recipe: if you swap one ingredient for a newer one, the dish can fail. **Do no
 | server-only | **0.0.1** | makes the build fail if server code is imported in the browser | server |
 
 **Dev dependencies**
-`typescript 5.9.3` · `eslint 9.39.0` · `eslint-config-next 16.4.0` · `tailwindcss 4.3.3` ·
+`typescript 5.9.3` · `eslint 9.39.0` · `eslint-config-next 16.4.6` · `tailwindcss 4.3.3` ·
 `@tailwindcss/postcss 4.3.3` · `postcss 8.5.28` · `@types/Node 24.20.4` · `@types/react 19.3.0` ·
 `@types/react-dom 19.3.0` · `@types/three 0\.186.1` · `@types/leaflet 1.9.22`
 
@@ -46,7 +46,7 @@ a recipe: if you swap one ingredient for a newer one, the dish can fail. **Do no
 | **ESLint 9.x** | ESLint 10 breaks `eslint-plugin-react` inside `eslint-config-next` | ESLint 10.12 → crash at lint time |
 | **TypeScript 5.9.x** | official Next 16 starter uses `^5` | TS 6/7 not proven with this toolchain |
 | **Firebase 13.x** | 13.0.0 is a brand-new major (7 Oct 2026) | not tested on purpose |
-| **Next ≥ 16.4.0** | 16.0.0–16.3.7 have a critical advisory | 16.4.0 passes audit for Next |
+| **Next ≥ 16.4.6** | 16.0.0–16.4.4 have known advisories | 16.4.6 passes audit for Next |
 
 **Upgrading React and R3F together later (only if the owner asks):** R3F 9.8.x allows `react <19.4`, so
 React 19.3.x + R3F 9.8.x + drei 10.7.9 is the next safe pair. Do it in a scratch branch, run `npm run check`, test the landing page in a real browser.

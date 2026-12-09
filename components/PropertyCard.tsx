@@ -25,6 +25,10 @@ function PropertyCard({
   const [isLightboxOpen, setIsLightboxOpen] = useState(false);
   const displayPrice =
     property.rent ?? property.rentPrice ?? property.price ?? 0;
+  const coverImage =
+    property.images?.[0] ?? property.imageUrl ?? "/images/prop1.jpg";
+  const displayLocation =
+    property.address ?? property.location ?? property.city;
 
   const handleImageClick = (e: React.MouseEvent) => {
     e.stopPropagation();
@@ -48,7 +52,7 @@ function PropertyCard({
             className="relative h-60 w-full overflow-hidden bg-gray-200 cursor-pointer"
           >
             <img
-              src={property.imageUrl}
+              src={coverImage}
               alt={property.title}
               className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-110"
             />
@@ -74,7 +78,7 @@ function PropertyCard({
               </div>
               <div className="flex items-center gap-1 text-gray-600">
                 <span className="text-slate-600 flex-shrink-0">📍</span>
-                <p className="text-sm truncate">{property.location}</p>
+                <p className="text-sm truncate">{displayLocation}</p>
               </div>
             </div>
 
@@ -181,7 +185,7 @@ function PropertyCard({
             {/* Image */}
             <div className="relative w-full h-auto rounded-2xl overflow-hidden shadow-2xl">
               <img
-                src={property.imageUrl}
+                src={coverImage}
                 alt={property.title}
                 className="w-full h-auto object-contain"
               />
@@ -190,7 +194,7 @@ function PropertyCard({
             {/* Image Info */}
             <div className="mt-4 text-center text-white">
               <h3 className="text-xl font-bold">{property.title}</h3>
-              <p className="text-gray-300 text-sm mt-2">{property.location}</p>
+              <p className="text-gray-300 text-sm mt-2">{displayLocation}</p>
             </div>
           </div>
         </div>

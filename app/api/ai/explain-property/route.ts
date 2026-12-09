@@ -40,7 +40,7 @@ ${USER_PREFERENCES}
 Property Details:
 - Title: ${property.title}
 - City: ${property.city}
-- Location: ${property.location}
+- Location: ${property.address ?? property.location ?? property.city}
 - Rent: ₹${rent.toLocaleString("en-IN")} per month
 - Bedrooms: ${bedrooms}
 - Bathrooms: ${property.bathrooms ?? property.baths ?? 0}
@@ -99,6 +99,6 @@ Here's an assessment of the "${property.title}" property:
 
 • **Bedroom Count:** With ${bedrooms} bedroom(s), this property ${bedrooms >= 2 ? 'meets' : 'does not meet'} the requirement for 2 or more bedrooms.
 
-• **Connectivity & Safety:** Located in ${property.location}, this area is known for good connectivity to IT hubs and is a safe neighbourhood.
+• **Connectivity & Safety:** Located in ${property.address ?? property.location ?? property.city}, this area is known for good connectivity to IT hubs and is a safe neighbourhood.
   `.trim();
 }

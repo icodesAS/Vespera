@@ -1,0 +1,921 @@
+[
+  {
+    "id": "prop-001",
+    "schemaVersion": 2,
+    "title": "Skyline 2BHK at Koregaon Park",
+    "city": "Pune",
+    "locality": "Koregaon Park",
+    "address": "Koregaon Park, Pune, Maharashtra",
+    "rent": 32000,
+    "deposit": 64000,
+    "bedrooms": 2,
+    "bathrooms": 2,
+    "areaSqFt": 1180,
+    "furnishing": "furnished",
+    "propertyType": "apartment",
+    "petFriendly": true,
+    "amenities": [
+      "Power Backup",
+      "Lift",
+      "Covered Parking",
+      "24x7 Security",
+      "Gym"
+    ],
+    "images": [
+      "/images/prop1.jpg"
+    ],
+    "lat": 18.5362,
+    "lng": 73.894,
+    "nearby": [
+      {
+        "kind": "it-park",
+        "name": "EON IT Park Kharadi",
+        "distanceKm": 6.8
+      },
+      {
+        "kind": "metro",
+        "name": "Kalyani Nagar Metro Station",
+        "distanceKm": 2.4
+      },
+      {
+        "kind": "market",
+        "name": "Lane 7 Koregaon Park",
+        "distanceKm": 0.6
+      }
+    ],
+    "availableFrom": "2026-11-01",
+    "createdAt": "2026-10-15T00:00:00.000Z"
+  },
+  {
+    "id": "prop-002",
+    "schemaVersion": 2,
+    "title": "Garden View Duplex",
+    "city": "Bengaluru",
+    "locality": "Hennur Road",
+    "address": "Hennur Road, Bengaluru, Karnataka",
+    "rent": 38000,
+    "deposit": 114000,
+    "bedrooms": 3,
+    "bathrooms": 3,
+    "areaSqFt": 1650,
+    "furnishing": "semi-furnished",
+    "propertyType": "villa",
+    "petFriendly": true,
+    "amenities": [
+      "Private Garden",
+      "Power Backup",
+      "Covered Parking",
+      "Clubhouse",
+      "Security"
+    ],
+    "images": [
+      "/images/prop2.jpg"
+    ],
+    "lat": 13.0358,
+    "lng": 77.6387,
+    "nearby": [
+      {
+        "kind": "it-park",
+        "name": "Manyata Tech Park",
+        "distanceKm": 3.5
+      },
+      {
+        "kind": "school",
+        "name": "Legacy School Bangalore",
+        "distanceKm": 2.1
+      },
+      {
+        "kind": "hospital",
+        "name": "Aster CMI Hospital",
+        "distanceKm": 5.4
+      }
+    ],
+    "availableFrom": "2026-11-15",
+    "createdAt": "2026-10-15T00:00:00.000Z"
+  },
+  {
+    "id": "prop-003",
+    "schemaVersion": 2,
+    "title": "Cozy Work-from-Home Ready Flat",
+    "city": "Pune",
+    "locality": "Baner",
+    "address": "Baner, Pune, Maharashtra",
+    "rent": 26000,
+    "deposit": 52000,
+    "bedrooms": 2,
+    "bathrooms": 2,
+    "areaSqFt": 1025,
+    "furnishing": "furnished",
+    "propertyType": "apartment",
+    "petFriendly": false,
+    "amenities": [
+      "Fiber Internet Ready",
+      "Study Desk",
+      "Power Backup",
+      "Lift",
+      "Parking"
+    ],
+    "images": [
+      "/images/prop3.jpg"
+    ],
+    "lat": 18.559,
+    "lng": 73.7868,
+    "nearby": [
+      {
+        "kind": "it-park",
+        "name": "Hinjewadi Phase 1 IT Park",
+        "distanceKm": 6.4
+      },
+      {
+        "kind": "hospital",
+        "name": "Jupiter Hospital Baner",
+        "distanceKm": 1.9
+      },
+      {
+        "kind": "market",
+        "name": "Baner High Street",
+        "distanceKm": 1.1
+      }
+    ],
+    "availableFrom": "2026-11-01",
+    "createdAt": "2026-10-15T00:00:00.000Z"
+  },
+  {
+    "id": "prop-004",
+    "schemaVersion": 2,
+    "title": "Lakefront Residences Studio+",
+    "city": "Bengaluru",
+    "locality": "Yelahanka",
+    "address": "Yelahanka, Bengaluru, Karnataka",
+    "rent": 24000,
+    "deposit": 48000,
+    "bedrooms": 1,
+    "bathrooms": 1,
+    "areaSqFt": 880,
+    "furnishing": "semi-furnished",
+    "propertyType": "studio",
+    "petFriendly": true,
+    "amenities": [
+      "Balcony",
+      "Power Backup",
+      "Lift",
+      "Walking Track",
+      "24x7 Security"
+    ],
+    "images": [
+      "/images/prop4.jpg"
+    ],
+    "lat": 13.1007,
+    "lng": 77.5963,
+    "nearby": [
+      {
+        "kind": "it-park",
+        "name": "Manyata Tech Park",
+        "distanceKm": 8.9
+      },
+      {
+        "kind": "market",
+        "name": "RMZ Galleria Mall",
+        "distanceKm": 1.8
+      },
+      {
+        "kind": "hospital",
+        "name": "Sparsh Hospital Yelahanka",
+        "distanceKm": 2.3
+      }
+    ],
+    "availableFrom": "2026-11-01",
+    "createdAt": "2026-10-15T00:00:00.000Z"
+  },
+  {
+    "id": "prop-005",
+    "schemaVersion": 2,
+    "title": "Modern 3BHK with Smart Locks",
+    "city": "Hyderabad",
+    "locality": "Gachibowli",
+    "address": "Gachibowli, Hyderabad, Telangana",
+    "rent": 40000,
+    "deposit": 80000,
+    "bedrooms": 3,
+    "bathrooms": 3,
+    "areaSqFt": 1720,
+    "furnishing": "furnished",
+    "propertyType": "apartment",
+    "petFriendly": false,
+    "amenities": [
+      "Smart Locks",
+      "Modular Kitchen",
+      "AC",
+      "Swimming Pool",
+      "Gym",
+      "Power Backup"
+    ],
+    "images": [
+      "/images/prop5.jpg"
+    ],
+    "lat": 17.4401,
+    "lng": 78.3489,
+    "nearby": [
+      {
+        "kind": "it-park",
+        "name": "DLF Cyber City Gachibowli",
+        "distanceKm": 1.5
+      },
+      {
+        "kind": "metro",
+        "name": "Raidurg Metro Station",
+        "distanceKm": 4.1
+      },
+      {
+        "kind": "hospital",
+        "name": "AIG Hospitals Gachibowli",
+        "distanceKm": 2.6
+      }
+    ],
+    "availableFrom": "2026-11-10",
+    "createdAt": "2026-10-15T00:00:00.000Z"
+  },
+  {
+    "id": "prop-006",
+    "schemaVersion": 2,
+    "title": "Penthouse with Terrace Garden",
+    "city": "Mumbai",
+    "locality": "Andheri West",
+    "address": "Andheri West, Mumbai, Maharashtra",
+    "rent": 45000,
+    "deposit": 135000,
+    "bedrooms": 3,
+    "bathrooms": 4,
+    "areaSqFt": 2100,
+    "furnishing": "furnished",
+    "propertyType": "apartment",
+    "petFriendly": true,
+    "amenities": [
+      "Terrace Garden",
+      "Sea Breeze Balcony",
+      "Lift",
+      "24x7 Security",
+      "AC"
+    ],
+    "images": [
+      "/images/prop6.jpg"
+    ],
+    "lat": 19.1364,
+    "lng": 72.8296,
+    "nearby": [
+      {
+        "kind": "metro",
+        "name": "DN Nagar Metro Station",
+        "distanceKm": 0.9
+      },
+      {
+        "kind": "it-park",
+        "name": "Nesco IT Park Goregaon",
+        "distanceKm": 4.5
+      },
+      {
+        "kind": "hospital",
+        "name": "Kokilaben Dhirubhai Ambani Hospital",
+        "distanceKm": 1.2
+      }
+    ],
+    "availableFrom": "2026-12-01",
+    "createdAt": "2026-10-15T00:00:00.000Z"
+  },
+  {
+    "id": "prop-007",
+    "schemaVersion": 2,
+    "title": "Family Friendly 2.5BHK",
+    "city": "Gurugram",
+    "locality": "DLF Phase 3",
+    "address": "DLF Phase 3, Gurugram, Haryana",
+    "rent": 30000,
+    "deposit": 60000,
+    "bedrooms": 3,
+    "bathrooms": 2,
+    "areaSqFt": 1285,
+    "furnishing": "semi-furnished",
+    "propertyType": "apartment",
+    "petFriendly": false,
+    "amenities": [
+      "Power Backup",
+      "Gated Society",
+      "Parking",
+      "Children Play Area",
+      "Balcony"
+    ],
+    "images": [
+      "/images/prop7.jpg"
+    ],
+    "lat": 28.494,
+    "lng": 77.094,
+    "nearby": [
+      {
+        "kind": "it-park",
+        "name": "DLF Cyber City",
+        "distanceKm": 1.3
+      },
+      {
+        "kind": "metro",
+        "name": "Moulsari Avenue Rapid Metro",
+        "distanceKm": 0.7
+      },
+      {
+        "kind": "market",
+        "name": "Ambience Mall Gurugram",
+        "distanceKm": 1.8
+      }
+    ],
+    "availableFrom": "2026-11-01",
+    "createdAt": "2026-10-15T00:00:00.000Z"
+  },
+  {
+    "id": "prop-008",
+    "schemaVersion": 2,
+    "title": "Sunlit Corner Apartment",
+    "city": "Bengaluru",
+    "locality": "Thanisandra",
+    "address": "Thanisandra, Bengaluru, Karnataka",
+    "rent": 27000,
+    "deposit": 81000,
+    "bedrooms": 2,
+    "bathrooms": 2,
+    "areaSqFt": 1150,
+    "furnishing": "unfurnished",
+    "propertyType": "apartment",
+    "petFriendly": true,
+    "amenities": [
+      "Corner Balcony",
+      "Lift",
+      "Covered Parking",
+      "Power Backup",
+      "Clubhouse"
+    ],
+    "images": [
+      "/images/prop8.jpg"
+    ],
+    "lat": 13.0623,
+    "lng": 77.6254,
+    "nearby": [
+      {
+        "kind": "it-park",
+        "name": "Manyata Tech Park",
+        "distanceKm": 2.9
+      },
+      {
+        "kind": "market",
+        "name": "Bhartiya Mall of Bengaluru",
+        "distanceKm": 1.6
+      }
+    ],
+    "availableFrom": "2026-11-01",
+    "createdAt": "2026-10-15T00:00:00.000Z"
+  },
+  {
+    "id": "prop-009",
+    "schemaVersion": 2,
+    "title": "Boutique Loft near Metro",
+    "city": "Delhi",
+    "locality": "Dwarka Sector 12",
+    "address": "Dwarka Sector 12, Delhi",
+    "rent": 25000,
+    "deposit": 50000,
+    "bedrooms": 2,
+    "bathrooms": 2,
+    "areaSqFt": 980,
+    "furnishing": "furnished",
+    "propertyType": "apartment",
+    "petFriendly": false,
+    "amenities": [
+      "AC",
+      "Modular Kitchen",
+      "Lift",
+      "Intercom",
+      "Power Backup"
+    ],
+    "images": [
+      "/images/prop9.jpg"
+    ],
+    "lat": 28.5921,
+    "lng": 77.0407,
+    "nearby": [
+      {
+        "kind": "metro",
+        "name": "Dwarka Sector 12 Metro Station",
+        "distanceKm": 0.4
+      },
+      {
+        "kind": "market",
+        "name": "City Centre Dwarka",
+        "distanceKm": 0.6
+      },
+      {
+        "kind": "hospital",
+        "name": "Manipal Hospital Dwarka",
+        "distanceKm": 2.1
+      }
+    ],
+    "availableFrom": "2026-11-01",
+    "createdAt": "2026-10-15T00:00:00.000Z"
+  },
+  {
+    "id": "prop-010",
+    "schemaVersion": 2,
+    "title": "Serene Walk-up with Balcony",
+    "city": "Noida",
+    "locality": "Sector 62",
+    "address": "Sector 62, Noida, Uttar Pradesh",
+    "rent": 23000,
+    "deposit": 46000,
+    "bedrooms": 2,
+    "bathrooms": 2,
+    "areaSqFt": 1040,
+    "furnishing": "semi-furnished",
+    "propertyType": "apartment",
+    "petFriendly": true,
+    "amenities": [
+      "Wide Balcony",
+      "Park Facing",
+      "Parking",
+      "24x7 Security"
+    ],
+    "images": [
+      "/images/prop10.jpg"
+    ],
+    "lat": 28.6279,
+    "lng": 77.3649,
+    "nearby": [
+      {
+        "kind": "metro",
+        "name": "Noida Electronic City Metro",
+        "distanceKm": 1.1
+      },
+      {
+        "kind": "it-park",
+        "name": "Candor TechSpace Sector 62",
+        "distanceKm": 0.9
+      },
+      {
+        "kind": "hospital",
+        "name": "Fortis Hospital Noida",
+        "distanceKm": 1.7
+      }
+    ],
+    "availableFrom": "2026-11-05",
+    "createdAt": "2026-10-15T00:00:00.000Z"
+  },
+  {
+    "id": "prop-011",
+    "schemaVersion": 2,
+    "title": "Heritage Inspired Builder Floor",
+    "city": "Kolkata",
+    "locality": "Ballygunge",
+    "address": "Ballygunge, Kolkata, West Bengal",
+    "rent": 36000,
+    "deposit": 72000,
+    "bedrooms": 3,
+    "bathrooms": 3,
+    "areaSqFt": 1580,
+    "furnishing": "semi-furnished",
+    "propertyType": "independent-house",
+    "petFriendly": true,
+    "amenities": [
+      "High Ceilings",
+      "Verandah",
+      "Covered Parking",
+      "Power Backup"
+    ],
+    "images": [
+      "/images/prop11.jpg"
+    ],
+    "lat": 22.528,
+    "lng": 88.3659,
+    "nearby": [
+      {
+        "kind": "metro",
+        "name": "Kalighat Metro Station",
+        "distanceKm": 1.9
+      },
+      {
+        "kind": "market",
+        "name": "Gariahat Market",
+        "distanceKm": 0.9
+      },
+      {
+        "kind": "hospital",
+        "name": "Belle Vue Clinic",
+        "distanceKm": 2.4
+      }
+    ],
+    "availableFrom": "2026-11-15",
+    "createdAt": "2026-10-15T00:00:00.000Z"
+  },
+  {
+    "id": "prop-012",
+    "schemaVersion": 2,
+    "title": "High-Rise with Skyline Deck",
+    "city": "Bengaluru",
+    "locality": "Whitefield",
+    "address": "Whitefield, Bengaluru, Karnataka",
+    "rent": 42000,
+    "deposit": 126000,
+    "bedrooms": 3,
+    "bathrooms": 3,
+    "areaSqFt": 1885,
+    "furnishing": "furnished",
+    "propertyType": "apartment",
+    "petFriendly": false,
+    "amenities": [
+      "Skyline Deck",
+      "Swimming Pool",
+      "Gym",
+      "Lift",
+      "Power Backup",
+      "Clubhouse"
+    ],
+    "images": [
+      "/images/prop12.jpg"
+    ],
+    "lat": 12.9698,
+    "lng": 77.7499,
+    "nearby": [
+      {
+        "kind": "it-park",
+        "name": "ITPL Whitefield",
+        "distanceKm": 1.8
+      },
+      {
+        "kind": "metro",
+        "name": "Whitefield (Kadugodi) Metro",
+        "distanceKm": 2.2
+      },
+      {
+        "kind": "market",
+        "name": "Phoenix Marketcity",
+        "distanceKm": 4.5
+      }
+    ],
+    "availableFrom": "2026-12-01",
+    "createdAt": "2026-10-15T00:00:00.000Z"
+  },
+  {
+    "id": "prop-013",
+    "schemaVersion": 2,
+    "title": "Compact Chic 2BHK",
+    "city": "Ahmedabad",
+    "locality": "Vastrapur",
+    "address": "Vastrapur, Ahmedabad, Gujarat",
+    "rent": 25500,
+    "deposit": 51000,
+    "bedrooms": 2,
+    "bathrooms": 2,
+    "areaSqFt": 920,
+    "furnishing": "furnished",
+    "propertyType": "apartment",
+    "petFriendly": false,
+    "amenities": [
+      "AC",
+      "Modular Kitchen",
+      "Lift",
+      "Parking",
+      "24x7 Security"
+    ],
+    "images": [
+      "/images/prop13.jpg"
+    ],
+    "lat": 23.035,
+    "lng": 72.5293,
+    "nearby": [
+      {
+        "kind": "market",
+        "name": "Alpha One Mall Vastrapur",
+        "distanceKm": 0.8
+      },
+      {
+        "kind": "school",
+        "name": "IIM Ahmedabad Campus",
+        "distanceKm": 1.3
+      },
+      {
+        "kind": "metro",
+        "name": "Vastrapur Metro Station",
+        "distanceKm": 1.5
+      }
+    ],
+    "availableFrom": "2026-11-01",
+    "createdAt": "2026-10-15T00:00:00.000Z"
+  },
+  {
+    "id": "prop-014",
+    "schemaVersion": 2,
+    "title": "Greenway Row House",
+    "city": "Chandigarh",
+    "locality": "Sector 9",
+    "address": "Sector 9, Chandigarh",
+    "rent": 43000,
+    "deposit": 86000,
+    "bedrooms": 4,
+    "bathrooms": 4,
+    "areaSqFt": 2450,
+    "furnishing": "semi-furnished",
+    "propertyType": "independent-house",
+    "petFriendly": true,
+    "amenities": [
+      "Lawn",
+      "Driveway Parking",
+      "Servant Quarter",
+      "Power Backup",
+      "Balcony"
+    ],
+    "images": [
+      "/images/prop14.jpg"
+    ],
+    "lat": 30.7478,
+    "lng": 76.7885,
+    "nearby": [
+      {
+        "kind": "market",
+        "name": "Sector 17 Plaza",
+        "distanceKm": 1.6
+      },
+      {
+        "kind": "hospital",
+        "name": "PGIMER Chandigarh",
+        "distanceKm": 3.1
+      }
+    ],
+    "availableFrom": "2026-12-01",
+    "createdAt": "2026-10-15T00:00:00.000Z"
+  },
+  {
+    "id": "prop-015",
+    "schemaVersion": 2,
+    "title": "Urban Oasis Duplex",
+    "city": "Pune",
+    "locality": "Aundh",
+    "address": "Aundh, Pune, Maharashtra",
+    "rent": 35000,
+    "deposit": 70000,
+    "bedrooms": 3,
+    "bathrooms": 3,
+    "areaSqFt": 1620,
+    "furnishing": "semi-furnished",
+    "propertyType": "villa",
+    "petFriendly": true,
+    "amenities": [
+      "Duplex Terrace",
+      "Covered Parking",
+      "Power Backup",
+      "Clubhouse",
+      "Security"
+    ],
+    "images": [
+      "/images/prop15.jpg"
+    ],
+    "lat": 18.558,
+    "lng": 73.8075,
+    "nearby": [
+      {
+        "kind": "it-park",
+        "name": "Hinjewadi Phase 1 IT Park",
+        "distanceKm": 8.2
+      },
+      {
+        "kind": "market",
+        "name": "Westend Mall Aundh",
+        "distanceKm": 0.7
+      },
+      {
+        "kind": "school",
+        "name": "DAV Public School Aundh",
+        "distanceKm": 1.2
+      }
+    ],
+    "availableFrom": "2026-11-15",
+    "createdAt": "2026-10-15T00:00:00.000Z"
+  },
+  {
+    "id": "prop-016",
+    "schemaVersion": 2,
+    "title": "Creative Studio Loft",
+    "city": "Bengaluru",
+    "locality": "HSR Layout",
+    "address": "HSR Layout, Bengaluru, Karnataka",
+    "rent": 21000,
+    "deposit": 63000,
+    "bedrooms": 1,
+    "bathrooms": 1,
+    "areaSqFt": 740,
+    "furnishing": "furnished",
+    "propertyType": "studio",
+    "petFriendly": false,
+    "amenities": [
+      "High-Speed WiFi",
+      "Work Desk",
+      "Power Backup",
+      "Two-Wheeler Parking"
+    ],
+    "images": [
+      "/images/prop16.jpg"
+    ],
+    "lat": 12.9121,
+    "lng": 77.6446,
+    "nearby": [
+      {
+        "kind": "it-park",
+        "name": "Ecospace Bellandur",
+        "distanceKm": 3.8
+      },
+      {
+        "kind": "metro",
+        "name": "HSR Layout Metro Station",
+        "distanceKm": 1.5
+      },
+      {
+        "kind": "market",
+        "name": "27th Main HSR Cafes",
+        "distanceKm": 0.4
+      }
+    ],
+    "availableFrom": "2026-11-01",
+    "createdAt": "2026-10-15T00:00:00.000Z"
+  },
+  {
+    "id": "prop-017",
+    "schemaVersion": 2,
+    "title": "Tech Park Adjacent Condo",
+    "city": "Hyderabad",
+    "locality": "Madhapur",
+    "address": "Madhapur, Hyderabad, Telangana",
+    "rent": 29500,
+    "deposit": 59000,
+    "bedrooms": 2,
+    "bathrooms": 2,
+    "areaSqFt": 1105,
+    "furnishing": "semi-furnished",
+    "propertyType": "apartment",
+    "petFriendly": false,
+    "amenities": [
+      "Lift",
+      "Covered Parking",
+      "Power Backup",
+      "Gym",
+      "24x7 Security"
+    ],
+    "images": [
+      "/images/prop17.jpg"
+    ],
+    "lat": 17.4483,
+    "lng": 78.3915,
+    "nearby": [
+      {
+        "kind": "it-park",
+        "name": "HITEC City Mindspace",
+        "distanceKm": 1.2
+      },
+      {
+        "kind": "metro",
+        "name": "HITEC City Metro Station",
+        "distanceKm": 0.8
+      },
+      {
+        "kind": "market",
+        "name": "Inorbit Mall Cyberabad",
+        "distanceKm": 2.3
+      }
+    ],
+    "availableFrom": "2026-11-01",
+    "createdAt": "2026-10-15T00:00:00.000Z"
+  },
+  {
+    "id": "prop-018",
+    "schemaVersion": 2,
+    "title": "Rooftop Lounge Residence",
+    "city": "Jaipur",
+    "locality": "Vaishali Nagar",
+    "address": "Vaishali Nagar, Jaipur, Rajasthan",
+    "rent": 41000,
+    "deposit": 82000,
+    "bedrooms": 3,
+    "bathrooms": 3,
+    "areaSqFt": 1900,
+    "furnishing": "furnished",
+    "propertyType": "apartment",
+    "petFriendly": true,
+    "amenities": [
+      "Rooftop Lounge",
+      "AC",
+      "Modular Kitchen",
+      "Lift",
+      "Covered Parking"
+    ],
+    "images": [
+      "/images/prop18.jpg"
+    ],
+    "lat": 26.9115,
+    "lng": 75.744,
+    "nearby": [
+      {
+        "kind": "market",
+        "name": "Amrapali Circle Market",
+        "distanceKm": 0.6
+      },
+      {
+        "kind": "hospital",
+        "name": "Shalby Hospital Jaipur",
+        "distanceKm": 1.9
+      }
+    ],
+    "availableFrom": "2026-11-20",
+    "createdAt": "2026-10-15T00:00:00.000Z"
+  },
+  {
+    "id": "prop-019",
+    "schemaVersion": 2,
+    "title": "Minimalist 2BHK Podium View",
+    "city": "Nagpur",
+    "locality": "Manish Nagar",
+    "address": "Manish Nagar, Nagpur, Maharashtra",
+    "rent": 26500,
+    "deposit": 53000,
+    "bedrooms": 2,
+    "bathrooms": 2,
+    "areaSqFt": 990,
+    "furnishing": "unfurnished",
+    "propertyType": "apartment",
+    "petFriendly": false,
+    "amenities": [
+      "Podium Garden",
+      "Lift",
+      "Parking",
+      "Power Backup",
+      "CCTV"
+    ],
+    "images": [
+      "/images/prop19.jpg"
+    ],
+    "lat": 21.087,
+    "lng": 79.0604,
+    "nearby": [
+      {
+        "kind": "metro",
+        "name": "Chhatrapati Square Metro",
+        "distanceKm": 2.5
+      },
+      {
+        "kind": "it-park",
+        "name": "MIHAN IT Park",
+        "distanceKm": 6.1
+      }
+    ],
+    "availableFrom": "2026-11-01",
+    "createdAt": "2026-10-15T00:00:00.000Z"
+  },
+  {
+    "id": "prop-020",
+    "schemaVersion": 2,
+    "title": "Premium 2BHK with Co-working Den",
+    "city": "Kochi",
+    "locality": "Elamakkara",
+    "address": "Elamakkara, Kochi, Kerala",
+    "rent": 31500,
+    "deposit": 94500,
+    "bedrooms": 2,
+    "bathrooms": 2,
+    "areaSqFt": 1280,
+    "furnishing": "furnished",
+    "propertyType": "apartment",
+    "petFriendly": true,
+    "amenities": [
+      "Co-working Den",
+      "Fiber WiFi",
+      "AC",
+      "Lift",
+      "Covered Parking"
+    ],
+    "images": [
+      "/images/prop20.jpg"
+    ],
+    "lat": 10.0258,
+    "lng": 76.2923,
+    "nearby": [
+      {
+        "kind": "metro",
+        "name": "Palarivattom Metro Station",
+        "distanceKm": 2.9
+      },
+      {
+        "kind": "market",
+        "name": "Lulu Mall Kochi",
+        "distanceKm": 3.1
+      },
+      {
+        "kind": "hospital",
+        "name": "Aster Medcity",
+        "distanceKm": 4.6
+      }
+    ],
+    "availableFrom": "2026-11-01",
+    "createdAt": "2026-10-15T00:00:00.000Z"
+  }
+]
