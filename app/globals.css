@@ -1,31 +1,108 @@
 @import "tailwindcss";
 
-:root {
-  --background: #f8fafc;
-  --foreground: #0f172a;
+@theme {
+  --color-bg-0: #05060a;
+  --color-bg-1: #0b0d14;
+  --color-surface: rgb(255 255 255 / 0.06);
+  --color-border: rgb(255 255 255 / 0.12);
+  --color-text: #edeef3;
+  --color-muted: #9aa0b4;
+  --color-violet: #7c5cff;
+  --color-cyan: #29d3ff;
+  --color-pink: #ff4fd8;
+  --color-amber: #ffb547;
+  --color-like: #2de08a;
+  --color-skip: #ff5c7a;
+  --radius-card: 1.5rem;
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --font-display: var(--font-space-grotesk), ui-sans-serif, system-ui, sans-serif;
+  --font-sans: var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-geist-mono), ui-monospace, monospace;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0f172a;
-    --foreground: #f1f5f9;
-  }
+:root {
+  color-scheme: dark;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: var(--color-bg-0);
+  color: var(--color-text);
+  font-family: var(--font-sans);
 }
 
-/* Smooth animations for PropertyCard */
+/* Range slider styling using design tokens */
+.vespera-range {
+  -webkit-appearance: none;
+  appearance: none;
+  background: transparent;
+  cursor: pointer;
+}
+
+.vespera-range:disabled {
+  cursor: not-allowed;
+}
+
+.vespera-range::-webkit-slider-runnable-track {
+  height: 6px;
+  background: transparent;
+}
+
+.vespera-range::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 22px;
+  width: 22px;
+  margin-top: -8px;
+  border-radius: 9999px;
+  background: var(--color-text);
+  border: 2px solid var(--color-violet);
+  box-shadow: 0 0 14px rgb(124 92 255 / 0.55);
+  transition: transform 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.vespera-range:hover:not(:disabled)::-webkit-slider-thumb {
+  transform: scale(1.08);
+  border-color: var(--color-cyan);
+  box-shadow: 0 0 18px rgb(41 211 255 / 0.65);
+}
+
+.vespera-range:focus-visible {
+  outline: none;
+}
+
+.vespera-range:focus-visible::-webkit-slider-thumb {
+  border-color: var(--color-cyan);
+  box-shadow: 0 0 0 4px rgb(41 211 255 / 0.35);
+}
+
+.vespera-range::-moz-range-track {
+  height: 6px;
+  background: transparent;
+}
+
+.vespera-range::-moz-range-thumb {
+  height: 22px;
+  width: 22px;
+  border-radius: 9999px;
+  background: var(--color-text);
+  border: 2px solid var(--color-violet);
+  box-shadow: 0 0 14px rgb(124 92 255 / 0.55);
+  transition: transform 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.vespera-range:hover:not(:disabled)::-moz-range-thumb {
+  transform: scale(1.08);
+  border-color: var(--color-cyan);
+}
+
+.vespera-range:focus-visible::-moz-range-thumb {
+  border-color: var(--color-cyan);
+  box-shadow: 0 0 0 4px rgb(41 211 255 / 0.35);
+}
+
+/* Smooth animations for PropertyCard and ambient blobs */
 @layer components {
   @keyframes fadeIn {
     from {
@@ -77,5 +154,13 @@ body {
 
   .animation-delay-4000 {
     animation-delay: 4s;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .animate-fade-in,
+    .animate-scale-in,
+    .animate-blob {
+      animation: none !important;
+    }
   }
 }
